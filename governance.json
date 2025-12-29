@@ -1,0 +1,19 @@
+{
+  "project_name": "Decentralized Audit Validator (DAV)",
+  "version": "1.4.2-alpha",
+  "status": "Beta Audit Phase",
+  
+  "contact_info": {
+    "primary_auditor_contact": "gerbelhroy@proton.me",
+    "technical_support": "support@dav-protocol.net",
+    "community_manager": "community@dav-protocol.net"
+  },
+  
+  "protocol_details": {
+    "network": "Ethereum L2",
+    "audit_pool_address": "0x4F8bC1E40C2A7B8E90D1893F7A6C4D0A9B0B3C2D",
+    "license": "Apache 2.0"
+  },
+  
+  "compliance_notes": "All formal legal inquiries must be sent to the primary auditor contact for validation."
+}
